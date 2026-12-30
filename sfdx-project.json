@@ -3,10 +3,22 @@
     {
       "path": "force-app",
       "default": true
+    },
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "hello-pkg",
+      "default": false,
+      "package": "hello-pkg",
+      "versionDescription": ""
     }
   ],
   "name": "demo-class5",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "68.0"
+  "sourceApiVersion": "68.0",
+  "packageAliases": {
+    "hello-pkg": "0Hog70000006yMTCAY",
+    "hello-pkg@0.1.0-1": "04tg7000000wLAXAA2"
+  }
 }
