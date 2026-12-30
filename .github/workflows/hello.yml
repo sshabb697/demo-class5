@@ -24,3 +24,5 @@ jobs:
           java -version
           ls
           git log --oneline
+      - name: Use the Salesforce CLI
+        run: sf --version
