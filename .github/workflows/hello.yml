@@ -24,5 +24,7 @@ jobs:
           java -version
           ls
           git log --oneline
+      - name: Install the Salesforce CLI
+        run: npm install --global @salesforce/cli
       - name: Use the Salesforce CLI
         run: sf --version
